@@ -1,6 +1,6 @@
 # BEANDM
 
-A VR shooter for Meta Quest, set in a neon city at night. Play it with friends.
+A VR shooter for Meta Quest, i just heard u fart buddy. ok.
 
 ## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANDM-for-friends.apk)
 

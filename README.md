@@ -18,7 +18,7 @@ Version 0.4.0
 ## Play together
 
 1. The first start needs internet and can take a minute, because the server may be asleep.
-2. Tap **Y** on the left controller to open the menu, then **Room**.
+2. Tap **Y** on the left controller to open the menu, then **Room**. (If you have a Sandevistan in a round, hold Y instead.)
 3. Everybody types in the **same room code**. Now you are together.
 
 ## Good to know

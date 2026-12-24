@@ -4,7 +4,7 @@ A VR shooter for Meta Quest, set in a neon city at night. Play it with friends.
 
 ## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANDM-for-friends.apk)
 
-Version 0.4.0
+Version 0.5.0
 
 ## Install it on your Quest
 

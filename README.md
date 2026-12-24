@@ -4,7 +4,7 @@ A VR shooter for Meta Quest, set in a neon city at night. Play it with friends.
 
 ## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANDM-for-friends.apk)
 
-Version 0.5.0
+Version 0.6.0
 
 ## Install it on your Quest
 
@@ -20,9 +20,11 @@ Version 0.5.0
 1. The first start needs internet and can take a minute, because the server may be asleep.
 2. Tap **Y** on the left controller to open the menu, then **Room**. (If you have a Sandevistan in a round, hold Y instead.)
 3. Everybody types in the **same room code**. Now you are together.
+4. A round starts when people are ready: press the red **READY** button by the big doors.
 
 ## Good to know
 
 - All controls are in the menu under **Controls**.
+- Want your own sound for the Sandevistan? Menu, **Settings**, **Choose my own sounds**: pick any sound file from your headset. It stays on your headset.
 - The game updates itself when you start it with internet. You only need a new app when somebody tells you so.
 - Update the app: download it again from here and install it over the old one.

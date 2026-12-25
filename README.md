@@ -4,7 +4,7 @@ A VR shooter for Meta Quest, i just heard u fart buddy. ok.
 
 ## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANRUNNERS.apk)
 
-Version 1.2.1. **You already have an older one? Please download this one and install it over it.**
+Version 1.3.0. **You already have an older one? Please download this one and install it over it.**
 
 ## Install it on your Quest
 
@@ -14,6 +14,12 @@ Version 1.2.1. **You already have an older one? Please download this one and ins
 4. Open your app list, pick **Unknown Sources**, and start **BEAN RUNNERS**.
 
 **The Quest won't install it?** Turn on developer mode first. That is done in the Meta Horizon app on your phone, in the settings of your headset. [Meta explains it here](https://developers.meta.com/vr/documentation/android-apps/enable-developer-mode/).
+
+## Or play on a PC
+
+1. Open [beandm.beanrunners.workers.dev](https://beandm.beanrunners.workers.dev) in Chrome or Edge on your computer.
+2. Press **Play on this PC**. All keys are on that page under **Controls**.
+3. Press **Tab**, open **Account** and log in with your name and password. No headset? Ask the owner for a code, then you can make an account on the PC.
 
 ## Play together
 

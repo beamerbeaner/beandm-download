@@ -1,19 +1,17 @@
 # BEAN RUNNERS
 
-*(called BEANDM before; the app below still has the old name and updates its game by itself)*
-
 A VR shooter for Meta Quest, i just heard u fart buddy. ok.
 
-## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANDM-for-friends.apk)
+## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANRUNNERS-for-friends.apk)
 
-Version 0.8.0
+Version 1.0.0 (this game was called BEANDM before)
 
 ## Install it on your Quest
 
 1. Open this page in the browser **on your headset**.
 2. Press **Download the app** above and wait until it is finished.
 3. Open the downloaded file and choose **Install**. If the Quest asks whether you allow apps from this source, say yes.
-4. Open your app list, pick **Unknown Sources**, and start **BEANDM**.
+4. Open your app list, pick **Unknown Sources**, and start **BEAN RUNNERS**.
 
 **The Quest won't install it?** Turn on developer mode first. That is done in the Meta Horizon app on your phone, in the settings of your headset. [Meta explains it here](https://developers.meta.com/vr/documentation/android-apps/enable-developer-mode/).
 

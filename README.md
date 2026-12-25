@@ -4,7 +4,7 @@ A VR shooter for Meta Quest, i just heard u fart buddy. ok.
 
 ## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANRUNNERS.apk)
 
-Version 1.3.0. **You already have an older one? Please download this one and install it over it.**
+Version 1.4.0. **You already have an older one? Please download this one and install it over it, one last time.** From now on the app updates itself.
 
 ## Install it on your Quest
 
@@ -18,8 +18,9 @@ Version 1.3.0. **You already have an older one? Please download this one and ins
 ## Or play on a PC
 
 1. Open [beandm.beanrunners.workers.dev](https://beandm.beanrunners.workers.dev) in Chrome or Edge on your computer.
-2. Press **Play on this PC**. All keys are on that page under **Controls**.
-3. Press **Tab**, open **Account** and log in with your name and password. No headset? Ask the owner for a code, then you can make an account on the PC.
+2. Type your account name and password and press **Log in and play**. The keys are on that page.
+
+No account yet? Make one in the app on your headset. No headset? Ask the owner for a code, press **Just look around**, then **Tab**, **Account**.
 
 ## Play together
 
@@ -32,8 +33,8 @@ Version 1.3.0. **You already have an older one? Please download this one and ins
 
 - All controls are in the menu under **Controls**.
 - Want your own sound for the Sandevistan? Menu, **Settings**, **Music and my own sounds**: press the button, open the shown address on your phone, type the code and pick any sound file. It stays on your headset.
-- The game updates itself when you start it with internet. You only need a new app when somebody tells you so.
-- Update the app: download it again from here and install it over the old one.
+- The game updates itself when you start it with internet.
+- The app itself does that too when you start it (from version 1.4.0 on). If your headset asks, allow it once.
 
 ## This game belongs to somebody
 

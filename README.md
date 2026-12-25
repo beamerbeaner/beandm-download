@@ -4,7 +4,7 @@ A VR shooter for Meta Quest, i just heard u fart buddy. ok.
 
 ## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANRUNNERS.apk)
 
-Version 1.2.0. **You already have an older one? Please download this one and install it over it.**
+Version 1.2.1. **You already have an older one? Please download this one and install it over it.**
 
 ## Install it on your Quest
 
@@ -17,9 +17,9 @@ Version 1.2.0. **You already have an older one? Please download this one and ins
 
 ## Play together
 
-1. The first start needs internet and can take a minute, because the server may be asleep.
-2. Tap **Y** on the left controller to open the menu, then **Friends**. (If you have a Sandevistan in a round, hold Y instead.)
-3. Everybody types in the **same room code**. Now you are together.
+1. The first start needs internet and can take a minute.
+2. Tap **Y** on the left controller to open the menu. (If you have a Sandevistan in a round, hold Y instead.) Open **Account** and make your account: a name and a password. You only get **one account per headset**, so pick a name you like.
+3. Open **Friends** in the menu. Everybody types in the **same room code**. Now you are together.
 4. Vote for the map, then press the red **READY** button by the big doors. When everybody is ready the round starts in 5 seconds.
 
 ## Good to know

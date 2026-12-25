@@ -4,7 +4,7 @@ A VR shooter for Meta Quest, i just heard u fart buddy. ok.
 
 ## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANRUNNERS.apk)
 
-Version 1.1.0 (this game was called BEANDM before)
+Version 1.2.0. **You already have an older one? Please download this one and install it over it.**
 
 ## Install it on your Quest
 
@@ -18,14 +18,14 @@ Version 1.1.0 (this game was called BEANDM before)
 ## Play together
 
 1. The first start needs internet and can take a minute, because the server may be asleep.
-2. Tap **Y** on the left controller to open the menu, then **Room**. (If you have a Sandevistan in a round, hold Y instead.)
+2. Tap **Y** on the left controller to open the menu, then **Friends**. (If you have a Sandevistan in a round, hold Y instead.)
 3. Everybody types in the **same room code**. Now you are together.
-4. A round starts when people are ready: press the red **READY** button by the big doors.
+4. Vote for the map, then press the red **READY** button by the big doors. When everybody is ready the round starts in 5 seconds.
 
 ## Good to know
 
 - All controls are in the menu under **Controls**.
-- Want your own sound for the Sandevistan? Menu, **Sounds**: press the button, open the shown address on your phone, type the code and pick any sound file. It stays on your headset.
+- Want your own sound for the Sandevistan? Menu, **Settings**, **Music and my own sounds**: press the button, open the shown address on your phone, type the code and pick any sound file. It stays on your headset.
 - The game updates itself when you start it with internet. You only need a new app when somebody tells you so.
 - Update the app: download it again from here and install it over the old one.
 

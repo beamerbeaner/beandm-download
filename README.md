@@ -2,7 +2,7 @@
 
 A VR shooter for Meta Quest, i just heard u fart buddy. ok.
 
-## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANRUNNERS-for-friends.apk)
+## [Download the app](https://github.com/beamerbeaner/beandm-download/raw/main/BEANRUNNERS.apk)
 
 Version 1.1.0 (this game was called BEANDM before)
 
